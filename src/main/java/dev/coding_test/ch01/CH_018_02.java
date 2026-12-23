@@ -7,7 +7,7 @@ public class CH_018_02 {
         for (int i = 0; i < requests.length; i++) {
             int sum = requests[i] * seconds[i];
 
-            if (requests[i] > 100) {
+            if (requests[i] >= 100) {
                 if (sum >= max) {
                     max = sum;
                 }
